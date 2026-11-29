@@ -1,8 +1,8 @@
 # slicing
-def reverse_words(s):
-    words = s.split()
-    return " ".join(words[::-1])
-print(reverse_words("Tech Mahindra Digital Catalyst"))  # Catalyst Digital Mahindra Tech
+#def reverse_words(s):
+ #   words = s.split()
+  #  return " ".join(words[::-1])
+#print(reverse_words("Tech Mahindra Digital Catalyst"))  # Catalyst Digital Mahindra Tech
 
 # two pointers
 def reverse_word(s):
